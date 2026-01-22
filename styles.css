@@ -1,0 +1,109 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header container */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header container */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 40px;              /* more horizontal spacing */
+  background-color: #1f2937;
+  color: #ffffff;
+  height: 72px;
+
+  gap: 24px;                    /* spacing between sections */
+}
+
+/* Logo section */
+.logo {
+  flex: 0 0 auto;               /* fixed size */
+}
+
+.logo h1 {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+/* Search bar */
+.search-bar {
+  flex: 1;                      /* takes center space */
+  display: flex;
+  justify-content: center;
+}
+
+.search-bar input {
+  width: 100%;
+  max-width: 480px;             /* wider search */
+  padding: 10px 16px;
+
+  border-radius: 8px;
+  border: none;
+  outline: none;
+
+  font-size: 16px;
+}
+
+/* User icon section */
+.user-icon {
+  flex: 0 0 auto;
+}
+
+.user-icon h1 {
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+  background-color: #1f2937; /* dark gray */
+  color: #ffffff;
+  height: 70px;
+}
+
+/* Logo section */
+.logo h1 {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Search bar */
+.search-bar {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.search-bar input {
+  width: 60%;
+  max-width: 400px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+/* User icon section */
+.user-icon h1 {
+  font-size: 18px;
+  cursor: pointer;
+}
