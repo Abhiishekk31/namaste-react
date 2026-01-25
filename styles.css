@@ -1,109 +1,140 @@
-/* Reset default browser styles */
+/* Reset + base */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Header container */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f8f8;
+}
+
+/* ================= HEADER ================= */
+
 .header {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  padding: 12px 24px;/* Reset default browser styles */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  align-items: center;
+  padding: 14px 40px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* Header container */
-.header {
+.logo img {
+  width: 120px;
+}
+
+.nav-items ul {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-
-  padding: 0 40px;              /* more horizontal spacing */
-  background-color: #1f2937;
-  color: #ffffff;
-  height: 72px;
-
-  gap: 24px;                    /* spacing between sections */
+  list-style: none;
+  gap: 25px;
 }
 
-/* Logo section */
-.logo {
-  flex: 0 0 auto;               /* fixed size */
-}
-
-.logo h1 {
-  font-size: 26px;
-  font-weight: 700;
-  letter-spacing: 0.5px;
+.nav-items li {
   cursor: pointer;
+  font-weight: 500;
+}
+
+.nav-items li:hover {
+  color: #ff5200;
+}
+
+/* ================= BODY ================= */
+
+.body {
+  padding: 30px 40px;
 }
 
 /* Search bar */
-.search-bar {
-  flex: 1;                      /* takes center space */
+.search {
   display: flex;
   justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
 }
 
-.search-bar input {
-  width: 100%;
-  max-width: 480px;             /* wider search */
-  padding: 10px 16px;
+.search input {
+  width: 320px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
 
-  border-radius: 8px;
+.search button {
+  padding: 10px 18px;
   border: none;
-  outline: none;
-
-  font-size: 16px;
-}
-
-/* User icon section */
-.user-icon {
-  flex: 0 0 auto;
-}
-
-.user-icon h1 {
-  font-size: 18px;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-  background-color: #1f2937; /* dark gray */
-  color: #ffffff;
-  height: 70px;
-}
-
-/* Logo section */
-.logo h1 {
-  font-size: 24px;
+  border-radius: 6px;
+  background-color: #ff5200;
+  color: white;
   font-weight: bold;
   cursor: pointer;
 }
 
-/* Search bar */
-.search-bar {
-  flex: 1;
-  display: flex;
-  justify-content: center;
+.search button:hover {
+  background-color: #e64a00;
 }
 
-.search-bar input {
-  width: 60%;
-  max-width: 400px;
-  padding: 8px 12px;
-  border-radius: 6px;
-  border: none;
-  outline: none;
+/* ================= RESTAURANT GRID ================= */
+
+.body > div:last-child {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+/* ================= RESTAURANT CARD ================= */
+
+.restaurant-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.restaurant-card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.restaurant-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.restaurant-card h3 {
+  margin-top: 10px;
   font-size: 16px;
 }
 
-/* User icon section */
-.user-icon h1 {
-  font-size: 18px;
-  cursor: pointer;
+.restaurant-card p {
+  font-size: 14px;
+  margin-top: 4px;
+  color: #555;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  background-color: #222;
+  color: #ddd;
+  padding: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer a {
+  color: #ff5200;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
 }
